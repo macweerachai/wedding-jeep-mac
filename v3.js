@@ -46,6 +46,16 @@
     }
   }
 
+  // ---------- รูปวงกลมบ่าวสาว: ซูมหน้าจากรูปคู่เดียวกัน ----------
+  var FACE_IMG = 'img/image.jpg?v=1';
+  var FACE_POS = ['50.6% 52.2%', '49.1% 15.5%'];   // [เจ้าสาว, เจ้าบ่าว]
+  document.querySelectorAll('.p-photo img').forEach(function (im, i) {
+    if (!FACE_POS[i]) return;
+    var f = el('span', 'v3-face'); f.setAttribute('role', 'img'); f.setAttribute('aria-label', i ? 'เจ้าบ่าว' : 'เจ้าสาว');
+    f.style.backgroundImage = 'url(' + FACE_IMG + ')'; f.style.backgroundPosition = FACE_POS[i];
+    im.replaceWith(f);
+  });
+
   // ---------- หน้าเปิดซอง ----------
   var cover = document.querySelector('.cover');
   if (cover) {
