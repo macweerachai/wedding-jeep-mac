@@ -56,6 +56,29 @@
     im.replaceWith(f);
   });
 
+  // ---------- Our Gallery: ชุดรูปใหม่ 14 รูป ----------
+  var GAL = [
+    // ชุดสูทน้ำตาล
+    ['14', 'frame c4', '50% 35%'],
+    ['10', 'rect half tilt-l', '45% 30%'], ['11', 'rect half tilt-r', '55% 40%'],
+    ['12', 'rect half tilt-l', '45% 50%'], ['13', 'rect half tilt-r', '60% 40%'],
+    // ชุดสูทดำ
+    ['06', 'circle third', '50% 10%'], ['07', 'circle third', '55% 15%'], ['09', 'circle third', '50% 12%'],
+    ['08', 'frame c4', '50% 50%'],
+    // ชุดแดง (ล้านนา)
+    ['02', 'frame big', '50% 50%'],
+    ['01', 'rect half tilt-l', '40% 35%'], ['03', 'rect half tilt-r', '50% 60%'],
+    ['04', 'rect half tilt-l', '50% 50%'], ['05', 'rect half tilt-r', '60% 70%']
+  ];
+  var col = document.querySelector('#v2-gallery .v2-collage');
+  if (col) {
+    col.innerHTML = GAL.map(function (g, i) {
+      var src = 'photos/gal-' + g[0] + '.jpg?v=1';
+      return '<button type="button" class="v2-ph v2-pop in ' + g[1] + '" style="--d:' + ((i % 3) * .12) + 's" data-src="' + src + '" aria-label="ดูรูป">' +
+        '<img src="' + src + '" alt="" loading="lazy" style="object-position:' + g[2] + '"></button>';
+    }).join('');
+  }
+
   // ---------- หน้าเปิดซอง ----------
   var cover = document.querySelector('.cover');
   if (cover) {
