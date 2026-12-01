@@ -66,7 +66,7 @@
     // ชุดสูทน้ำตาล
     ['14', 'frame c4', '50% 35%'],
     ['10', 'rect half tilt-l', '45% 30%'], ['11', 'rect half tilt-r', '55% 40%'],
-    ['15', 'frame c4', '50% 40%'],
+    ['15', 'rect half tilt-l', '45% 45%'], ['16', 'rect half tilt-r', '58% 40%'],
     ['12', 'rect half tilt-l', '45% 50%'], ['13', 'rect half tilt-r', '60% 40%'],
     // ชุดสูทดำ
     ['06', 'circle third', '50% 10%'], ['07', 'circle third', '55% 15%'], ['09', 'circle third', '50% 12%'],
