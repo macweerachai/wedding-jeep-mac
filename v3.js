@@ -50,13 +50,12 @@
     }
   }
 
-  // ---------- รูปวงกลมบ่าวสาว: ซูมหน้าจากรูปคู่เดียวกัน ----------
-  var FACE_IMG = 'img/image.jpg?v=1';
-  var FACE_POS = ['50.6% 52.2%', '49.1% 15.5%'];   // [เจ้าสาว, เจ้าบ่าว]
+  // ---------- รูปวงกลมบ่าวสาว: รูปเดี่ยวครอปหน้า ----------
+  var FACES = ['img/face-bride.jpg?v=1', 'img/face-groom.jpg?v=1'];   // [เจ้าสาว, เจ้าบ่าว]
   document.querySelectorAll('.p-photo img').forEach(function (im, i) {
-    if (!FACE_POS[i]) return;
+    if (!FACES[i]) return;
     var f = el('span', 'v3-face'); f.setAttribute('role', 'img'); f.setAttribute('aria-label', i ? 'เจ้าบ่าว' : 'เจ้าสาว');
-    f.style.backgroundImage = 'url(' + FACE_IMG + ')'; f.style.backgroundPosition = FACE_POS[i];
+    f.style.backgroundImage = 'url(' + FACES[i] + ')'; f.style.backgroundPosition = '50% 50%'; f.style.backgroundSize = 'cover';
     im.replaceWith(f);
   });
 
