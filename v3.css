@@ -202,3 +202,13 @@
 .v3-peony.bl, .v3-peony.br { top: auto; bottom: 0; }
 .v3-peony.bl { left: 0; transform: scaleY(-1); }
 .v3-peony.br { right: 0; transform: scale(-1, -1); }
+
+/* ===================== v3.12 หน้าเปิดซอง: Jib & Mac ฟอนต์เดียวกับการ์ดด้านหลัง (อวยพร) ===================== */
+.cover .cv-names {
+  font-family: 'Great Vibes', cursive; font-weight: 400; letter-spacing: 0;
+  font-size: clamp(60px, 18vw, 86px); line-height: 1.1; padding: 0 14px 10px;
+}
+.cover .cv-names .v3-amp {
+  font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: .8em; margin: 0 .12em; top: 0;
+  background: none; -webkit-text-fill-color: #c9a24a; color: #c9a24a;
+}

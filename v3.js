@@ -8,7 +8,7 @@
 
   // ฟอนต์แบบเดียวกับการ์ด
   var lk = document.createElement('link'); lk.rel = 'stylesheet';
-  lk.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Corinthia:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Sarabun:wght@300;400;500&display=swap';
+  lk.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Corinthia:wght@700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Sarabun:wght@300;400;500&display=swap';
   document.head.appendChild(lk);
 
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
