@@ -2,7 +2,7 @@
 window.WED_CONFIG = {
   API_URL: 'https://script.google.com/macros/s/AKfycbzcEahkdVN-mxCggDahEUknBaYZyPZZKMRFba9w9HBsCdD8uMd5C7JwcVxE9UED2A3x/exec',
   EVENT: {
-    coupleTitle: 'Jeep & Mac',
+    coupleTitle: 'Jib & Mac',
     groomName: 'วีระชัย จิตสุวรรณทยา (แม็ค)',
     brideName: 'วันเพ็ญ เก่งกล้า (จิ๊บ)',
     dateText: 'วันศุกร์ที่ 19 กุมภาพันธ์ 2570',

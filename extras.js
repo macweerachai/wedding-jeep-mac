@@ -402,7 +402,7 @@
     var site = location.href.split(/[?#]/)[0];
     var cal = el('div', 'cal-wrap');
     cal.innerHTML = '<button type="button" class="cal-btn" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span></span></button>' +
-      '<div class="cal-menu" hidden><a class="cal-g" target="_blank" rel="noopener"></a><a class="cal-i" download="Jeep-Mac-Wedding.ics"></a></div>';
+      '<div class="cal-menu" hidden><a class="cal-g" target="_blank" rel="noopener"></a><a class="cal-i" download="Jib-Mac-Wedding.ics"></a></div>';
     var cb = cal.querySelector('.cal-btn'), cm = cal.querySelector('.cal-menu');
     cb.querySelector('span').textContent = tx('cal');
     cb.addEventListener('click', function (e) { e.stopPropagation(); cm.hidden = !cm.hidden; cb.setAttribute('aria-expanded', String(!cm.hidden)); });
@@ -411,7 +411,7 @@
     cg.textContent = tx('calG');
     cg.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(EVT.title) +
       '&dates=' + EVT.s + '/' + EVT.e + '&location=' + encodeURIComponent(EVT.place) + '&details=' + encodeURIComponent(site);
-    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JeepMac//Wedding//TH', 'BEGIN:VEVENT', 'UID:jeep-mac-20270219@wedding',
+    var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//JibMac//Wedding//TH', 'BEGIN:VEVENT', 'UID:jib-mac-20270219@wedding',
       'DTSTAMP:20261006T000000Z', 'DTSTART:' + EVT.s, 'DTEND:' + EVT.e, 'SUMMARY:' + EVT.title,
       'LOCATION:' + EVT.place.replace(/,/g, '\\,'), 'DESCRIPTION:' + site,
       'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', 'DESCRIPTION:' + EVT.title, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
