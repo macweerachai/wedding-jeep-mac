@@ -212,3 +212,23 @@
   font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: .8em; margin: 0 .12em; top: 0;
   background: none; -webkit-text-fill-color: #c9a24a; color: #c9a24a;
 }
+
+/* ===================== v3.13 ===================== */
+/* หน้าเปิดซอง: ชื่อเล็กลง + ดอกไม้ 4 มุมเล็กลง */
+.cover .cv-names { font-size: clamp(48px, 14vw, 68px); }
+.cover .v3-peony { width: min(32vw, 210px); }
+/* มือถือ: การ์ดรายละเอียดขึ้นก่อน แล้วรูปคู่ตามมาด้านล่าง */
+@media (max-width: 899px) {
+  .hero.has-photo.hero-m { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; padding: 0 0 56px; min-height: auto; }
+  .hero.has-photo.hero-m::before { display: none; }
+  .hero.has-photo.hero-m .hero-inner { order: 1; }
+  .hero.has-photo.hero-m .hero-bg {
+    order: 2; position: relative; inset: auto; z-index: 0; height: auto; aspect-ratio: 4 / 5; margin: 0;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 14%); mask-image: linear-gradient(180deg, transparent 0%, #000 14%);
+  }
+  .hero.has-photo.hero-m .hero-bg img { object-position: 58% 45%; }
+  .hero.has-photo.hero-m .scroll-cue { order: 3; position: static; margin: 10px auto 0; color: var(--c-maroon); }
+  .hero.has-photo .v3-topkick { display: none; }
+  .hero.has-photo .hero-inner.v3-card .kicker-en { display: flex; }
+  .hero.has-photo .hero-inner.v3-card { padding-top: 84px; margin-top: 0; border-radius: 0; }
+}
