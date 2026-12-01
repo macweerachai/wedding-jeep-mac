@@ -232,3 +232,5 @@
   .hero.has-photo .hero-inner.v3-card .kicker-en { display: flex; }
   .hero.has-photo .hero-inner.v3-card { padding-top: 84px; margin-top: 0; border-radius: 0; }
 }
+/* v3.14 ชื่อ Jib & Mac: เผื่อพื้นที่หางตัวอักษรไม่ให้ขาด (background-clip:text ตัดส่วนที่เกินกล่อง) */
+.cover .cv-names { line-height: 1.25; padding: .22em .3em .28em; margin: 0 0 -.1em; overflow: visible; }
