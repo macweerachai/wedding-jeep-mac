@@ -11,7 +11,7 @@
       back: '← กลับหน้าแรก', nav_rsvp: 'ตอบรับคำเชิญ', nav_seat: 'ค้นหาที่นั่ง',
       conn_err: 'เชื่อมต่อไม่ได้ ลองอีกครั้ง',
       /* home */
-      t_home: 'Jeep & Mac · งานแต่งงาน 19.02.2027',
+      t_home: 'Jib & Mac · งานแต่งงาน 19.02.2027',
       hero_nick: 'จิ๊บ & แม็ค', hero_day: 'ศุกร์', hero_time: '16:00 น.', hero_venue: 'ริมธารา พระราม 3',
       cd_d: 'วัน', cd_h: 'ชั่วโมง', cd_m: 'นาที', cd_s: 'วินาที',
       invite_lead: 'สอง W หนึ่งรักตลอดไป',
@@ -32,7 +32,7 @@
       st_closed: 'ปิดรับ RSVP แล้ว', st_closed_msg: 'หากมีการเปลี่ยนแปลง กรุณาติดต่อแม็คโดยตรง',
       footer: 'ขอบคุณที่มาร่วมเป็นส่วนหนึ่งของความทรงจำ',
       /* rsvp */
-      t_rsvp: 'ตอบรับคำเชิญ · Jeep & Mac',
+      t_rsvp: 'ตอบรับคำเชิญ · Jib & Mac',
       r_eyebrow: 'ขอเรียนเชิญ', r_h1: 'ตอบรับคำเชิญ', r_desc: 'กรอกรหัสคำเชิญที่ระบุในการ์ด/ข้อความเชิญ เพื่อยืนยันการเข้าร่วมงาน',
       r_step1: 'ยืนยันคำเชิญ', r_code: 'รหัสคำเชิญ (Party Code)', r_code_ph: 'เช่น ABC123', r_lookup: 'ค้นหา',
       r_notfound: 'ไม่พบรหัสคำเชิญนี้ ตรวจสอบอีกครั้งหรือติดต่อแม็ค',
@@ -45,7 +45,7 @@
       r_closed: 'ขณะนี้ปิดรับการตอบรับแล้ว', r_exceeds: 'จำนวนรายชื่อเกินที่นั่งที่กำหนด ({n} ที่)',
       r_fail: 'ส่งไม่สำเร็จ ลองอีกครั้ง', r_ok: 'บันทึกการตอบรับเรียบร้อยแล้ว ขอบคุณครับ/ค่ะ 🙏',
       /* seat */
-      t_seat: 'ค้นหาที่นั่ง · Jeep & Mac',
+      t_seat: 'ค้นหาที่นั่ง · Jib & Mac',
       s_eyebrow: 'พบกันที่งาน', s_h1: 'ค้นหาที่นั่งของคุณ', s_desc: 'พิมพ์ชื่อหรือชื่อเล่นเพื่อค้นหาเลขโต๊ะของคุณในงาน',
       s_step1: 'ค้นหาชื่อในรายชื่อแขก', s_label: 'ชื่อ หรือ ชื่อเล่น', s_ph: 'เช่น สมชาย หรือ ชาย', s_btn: 'ค้นหา',
       s_min: 'กรุณาพิมพ์อย่างน้อย 2 ตัวอักษร', s_none: 'ไม่พบชื่อนี้ในรายชื่อผู้ยืนยันเข้าร่วมงาน', s_table: 'โต๊ะ {n}'
@@ -53,12 +53,12 @@
     en: {
       back: '← Back to home', nav_rsvp: 'RSVP', nav_seat: 'Find my seat',
       conn_err: 'Connection failed. Please try again.',
-      t_home: 'Jeep & Mac · Wedding 19.02.2027',
-      hero_nick: 'Jeep & Mac', hero_day: 'Fri', hero_time: '4:00 PM', hero_venue: 'Rimtara, Rama 3 · Bangkok',
+      t_home: 'Jib & Mac · Wedding 19.02.2027',
+      hero_nick: 'Jib & Mac', hero_day: 'Fri', hero_time: '4:00 PM', hero_venue: 'Rimtara, Rama 3 · Bangkok',
       cd_d: 'Days', cd_h: 'Hours', cd_m: 'Min', cd_s: 'Sec',
       invite_lead: 'Two hearts, one story',
       invite_text: 'Together with our families, we joyfully request<br>the honour of your presence at the wedding of',
-      bride_role: 'Bride', bride_name: 'Wanpen Kangkla', bride_nick: '"Jeep"', bride_parent: 'Daughter of Mrs. Prem Kangkla',
+      bride_role: 'Bride', bride_name: 'Wanpen Kangkla', bride_nick: '"Jib"', bride_parent: 'Daughter of Mrs. Prem Kangkla',
       groom_role: 'Groom', groom_name: 'Weerachai Jitsuwantaya', groom_nick: '"Mac"', groom_parent: 'Son of Mrs. Sopa Jitsuwantaya',
       when_h: 'Date & Venue', date_label: 'Date', venue_label: 'Venue', map_btn: 'Open in Google Maps',
       sched_h: 'Schedule',
@@ -73,7 +73,7 @@
       st_open: 'RSVP is open', st_open_msg: 'Tap "RSVP" below to confirm your attendance.',
       st_closed: 'RSVP is closed', st_closed_msg: 'For any changes, please contact Mac directly.',
       footer: 'Thank you for being part of our story',
-      t_rsvp: 'RSVP · Jeep & Mac',
+      t_rsvp: 'RSVP · Jib & Mac',
       r_eyebrow: "You're invited", r_h1: 'RSVP', r_desc: 'Enter the invitation code from your card or message to confirm your attendance.',
       r_step1: 'Verify your invitation', r_code: 'Invitation code (Party Code)', r_code_ph: 'e.g. ABC123', r_lookup: 'Look up',
       r_notfound: 'Invitation code not found. Please check again or contact Mac.',
@@ -85,7 +85,7 @@
       r_over: 'You have reached the maximum of {n} seats', r_fillall: 'Please enter a name for every guest', r_needone: 'Please add at least 1 guest',
       r_closed: 'RSVP is now closed', r_exceeds: 'Too many guests for your invitation ({n} seats)',
       r_fail: 'Could not send. Please try again.', r_ok: 'Your reply has been saved. Thank you! 🙏',
-      t_seat: 'Find my seat · Jeep & Mac',
+      t_seat: 'Find my seat · Jib & Mac',
       s_eyebrow: 'See you there', s_h1: 'Find your seat', s_desc: 'Type your name or nickname to find your table number.',
       s_step1: 'Search the guest list', s_label: 'Name or nickname', s_ph: 'e.g. Somchai', s_btn: 'Search',
       s_min: 'Please type at least 2 characters', s_none: 'This name was not found among confirmed guests', s_table: 'Table {n}'
@@ -93,7 +93,7 @@
     ja: {
       back: '← ホームへ戻る', nav_rsvp: 'ご出欠の回答', nav_seat: 'お席を探す',
       conn_err: '接続できませんでした。もう一度お試しください。',
-      t_home: 'Jeep & Mac · 結婚式 2027.02.19',
+      t_home: 'Jib & Mac · 結婚式 2027.02.19',
       hero_nick: 'ジップ & マック', hero_day: '金', hero_time: '16:00', hero_venue: 'リムターラ（ラマ3世通り・バンコク）',
       cd_d: '日', cd_h: '時間', cd_m: '分', cd_s: '秒',
       invite_lead: 'ふたりで紡ぐ、これからの物語。',
@@ -113,7 +113,7 @@
       st_open: '回答受付中', st_open_msg: '下の「ご出欠の回答」ボタンからご回答ください。',
       st_closed: '回答受付終了', st_closed_msg: '変更がある場合は、マックまで直接ご連絡ください。',
       footer: '私たちの大切な日にお越しいただき、ありがとうございます',
-      t_rsvp: 'ご出欠の回答 · Jeep & Mac',
+      t_rsvp: 'ご出欠の回答 · Jib & Mac',
       r_eyebrow: 'ご招待', r_h1: 'ご出欠の回答', r_desc: '招待状またはメッセージに記載の招待コードを入力してください。',
       r_step1: '招待の確認', r_code: '招待コード（Party Code）', r_code_ph: '例：ABC123', r_lookup: '検索',
       r_notfound: '招待コードが見つかりません。再度ご確認いただくか、マックまでご連絡ください。',
@@ -125,7 +125,7 @@
       r_over: 'ご招待人数の上限（{n} 名）に達しています', r_fillall: 'すべての出席者のお名前をご入力ください', r_needone: '出席者を1名以上追加してください',
       r_closed: '現在、回答の受付は終了しています', r_exceeds: '出席者数がご招待人数（{n} 名）を超えています',
       r_fail: '送信できませんでした。もう一度お試しください。', r_ok: 'ご回答を受け付けました。ありがとうございます🙏',
-      t_seat: 'お席を探す · Jeep & Mac',
+      t_seat: 'お席を探す · Jib & Mac',
       s_eyebrow: '会場でお会いしましょう', s_h1: 'お席を探す', s_desc: 'お名前またはニックネームを入力して、テーブル番号をご確認ください。',
       s_step1: 'ゲストリストから検索', s_label: 'お名前またはニックネーム', s_ph: '例：ソムチャイ', s_btn: '検索',
       s_min: '2文字以上入力してください', s_none: '出席確定のゲストリストにこのお名前は見つかりませんでした', s_table: 'テーブル {n}'

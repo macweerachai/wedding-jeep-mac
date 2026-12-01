@@ -82,6 +82,10 @@
     }).join('');
   }
 
+  // ---------- รูป "วันที่ฉันตอบตกลง": ซูมเข้าหาบ่าวสาว ----------
+  var archImg = document.querySelector('.v2-arch img');
+  if (archImg) { var clip = el('span', 'v3-archclip'); archImg.parentNode.insertBefore(clip, archImg); clip.appendChild(archImg); }
+
   // ---------- หน้าเปิดซอง ----------
   var cover = document.querySelector('.cover');
   if (cover) {
@@ -102,5 +106,7 @@
       '<span>' + hz[0] + '</span><small>' + hz[1] + '</small>';
     cover.insertBefore(peony('l'), cover.firstChild);
     cover.insertBefore(peony('r'), cover.firstChild);
+    cover.insertBefore(peony('bl'), cover.firstChild);
+    cover.insertBefore(peony('br'), cover.firstChild);
   }
 })();

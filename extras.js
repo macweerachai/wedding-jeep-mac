@@ -398,7 +398,7 @@
   var schedSec = document.querySelector('.sched-block');
   if (schedSec) {
     var EVT = { s: '20270219T090000Z', e: '20270219T150000Z',
-      title: 'งานแต่งงาน จิ๊บ & แม็ค (Jeep & Mac Wedding)', place: 'ห้องริมนที ริมธารา พระราม 3 (Rimtara Rama 3), SV City, Bangkok' };
+      title: 'งานแต่งงาน จิ๊บ & แม็ค (Jib & Mac Wedding)', place: 'ห้องริมนที ริมธารา พระราม 3 (Rimtara Rama 3), SV City, Bangkok' };
     var site = location.href.split(/[?#]/)[0];
     var cal = el('div', 'cal-wrap');
     cal.innerHTML = '<button type="button" class="cal-btn" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg><span></span></button>' +
@@ -540,12 +540,12 @@
   cover.setAttribute('aria-label', tx('tap'));
   cover.innerHTML =
     '<p class="kicker-en cv-top">' + tx('top') + '</p>' +
-    '<p class="cv-names">Jeep &amp; Mac</p>' +
+    '<p class="cv-names">Jib &amp; Mac</p>' +
     '<div class="cv-line"></div>' +
     '<p class="cv-date">19 · 02 · 2027</p>' +
     '<div class="cv-env" role="button" tabindex="0" aria-label="' + tx('tap') + '">' +
       '<span class="cv-back"></span>' +
-      '<span class="cv-card"><b>Jeep &amp; Mac</b><i>19.02.2027</i></span>' +
+      '<span class="cv-card"><b>Jib &amp; Mac</b><i>19.02.2027</i></span>' +
       '<span class="cv-photo"><img src="photos/studio-1.jpg" alt=""></span>' +
       '<span class="cv-front"></span>' +
       '<span class="cv-flap"></span>' +
