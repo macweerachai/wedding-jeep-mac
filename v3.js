@@ -84,6 +84,19 @@
   if (cover) {
     var cvN = cover.querySelector('.cv-names');
     if (cvN) cvN.innerHTML = cvN.innerHTML.replace('&amp;', '<span class="v3-amp v3-gold">&amp;</span>');
+    // วันที่แบบการ์ด
+    var cvD = cover.querySelector('.cv-date');
+    if (cvD) cvD.replaceWith(el('div', 'v3-date', '<span>FEBRUARY</span><b>19</b><span>2027</span>'));
+    // ข้อความบอกให้แตะที่โลโก้
+    var HINT = {
+      th: ['แตะที่โลโก้ WW เพื่อเปิดการ์ดเชิญ', 'TAP TO OPEN'],
+      en: ['Tap the WW seal to open', 'YOUR INVITATION'],
+      ja: ['WWのシールをタップして開く', 'TAP TO OPEN']
+    };
+    var hz = HINT[window.WED_LANG] || HINT.th;
+    var hint = cover.querySelector('.cv-hint');
+    if (hint) hint.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg>' +
+      '<span>' + hz[0] + '</span><small>' + hz[1] + '</small>';
     cover.insertBefore(peony('l'), cover.firstChild);
     cover.insertBefore(peony('r'), cover.firstChild);
   }
