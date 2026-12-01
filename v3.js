@@ -33,6 +33,8 @@
     inner.classList.add('v3-card');
     inner.insertBefore(peony('l'), inner.firstChild);
     inner.insertBefore(peony('r'), inner.firstChild);
+    inner.insertBefore(peony('bl'), inner.firstChild);
+    inner.insertBefore(peony('br'), inner.firstChild);
     var kick = inner.querySelector('.kicker-en');
     var logo = el('img', 'v3-logo'); logo.src = LOGO; logo.alt = 'WW';
     if (kick) kick.insertAdjacentElement('afterend', logo);
