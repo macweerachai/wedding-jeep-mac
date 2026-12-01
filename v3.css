@@ -237,3 +237,5 @@
 /* v3.15 การ์ดหน้าแรก: ดอกไม้มุมล่างซ้าย-ขวาด้วย */
 .hero-inner.v3-card .v3-peony.bl, .hero-inner.v3-card .v3-peony.br { width: min(34vw, 200px); opacity: .9; }
 .hero.has-photo .hero-inner.v3-card { padding-bottom: 72px; }
+/* v3.16 การ์ดหน้าแรก: ดอกไม้มุมบนขนาดเท่ามุมล่าง */
+.hero-inner.v3-card .v3-peony { width: min(34vw, 200px); }
