@@ -8,11 +8,17 @@
 
   // ฟอนต์แบบเดียวกับการ์ด
   var lk = document.createElement('link'); lk.rel = 'stylesheet';
-  lk.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Corinthia:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Thai:wght@400;500&display=swap';
+  lk.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Corinthia:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Sarabun:wght@300;400;500&display=swap';
   document.head.appendChild(lk);
 
   function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
   function peony(side) { var i = el('img', 'v3-peony ' + side); i.alt = ''; i.setAttribute('aria-hidden', 'true'); i.onerror = function () { i.remove(); }; i.src = PEONY; return i; }
+
+  // รูปหน้าแรกใหม่ (ชุดเจ้าสาว + สูทน้ำตาล ริมหน้าต่าง)
+  var HERO_IMG = 'photos/image.jpg';
+  var hb = document.querySelector('.hero-bg img');
+  if (hb) { hb.src = HERO_IMG; hb.style.objectPosition = window.matchMedia('(max-width:899px)').matches ? '46% 28%' : '50% 32%'; }
+  document.querySelectorAll('.hero-bg source').forEach(function (s) { s.remove(); });
 
   // เปลี่ยนโลโก้ทุกจุดเป็นโลโก้ทอง
   document.querySelectorAll('img[src*="ww-monogram"]').forEach(function (im) { im.src = LOGO; });
