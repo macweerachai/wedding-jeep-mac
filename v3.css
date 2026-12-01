@@ -171,3 +171,19 @@
 }
 .cover .cv-names { white-space: nowrap; font-size: clamp(54px, 16.5vw, 84px); }
 .cover .cv-env:focus { outline: none; }
+
+/* ===================== v3.7 มือถือ: THE WEDDING OF ขึ้นก่อน บนรูป ===================== */
+.v3-topkick { display: none; }
+@media (max-width: 899px) {
+  .hero.has-photo .v3-topkick {
+    display: flex; position: absolute; left: 0; right: 0; top: calc(env(safe-area-inset-top, 0px) + 13svh); z-index: 2;
+    align-items: center; justify-content: center; gap: 12px; margin: 0;
+    font-family: var(--f-caps); font-weight: 600; font-size: 13px; letter-spacing: .32em; text-transform: uppercase;
+    color: var(--c-maroon); text-shadow: 0 1px 10px rgba(255,255,255,.9);
+  }
+  .hero.has-photo .v3-topkick::before, .hero.has-photo .v3-topkick::after { content: ""; width: 36px; height: 1.2px; }
+  .hero.has-photo .v3-topkick::before { background: linear-gradient(to right, rgba(122,66,64,0), var(--c-maroon)); }
+  .hero.has-photo .v3-topkick::after { background: linear-gradient(to left, rgba(122,66,64,0), var(--c-maroon)); }
+  .hero.has-photo .hero-inner.v3-card .kicker-en { display: none; }
+  .hero.has-photo .hero-inner.v3-card { padding-top: 30px; }
+}

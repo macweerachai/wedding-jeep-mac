@@ -20,6 +20,10 @@
   if (hb) { hb.src = HERO_IMG; hb.style.objectPosition = window.matchMedia('(max-width:899px)').matches ? '58% 40%' : '58% 42%'; }
   document.querySelectorAll('.hero-bg source').forEach(function (s) { s.remove(); });
 
+  // มือถือ: THE WEDDING OF ขึ้นก่อนบนรูป
+  var heroEl = document.querySelector('.hero');
+  if (heroEl) heroEl.appendChild(el('p', 'v3-topkick', 'The Wedding of'));
+
   // เปลี่ยนโลโก้ทุกจุดเป็นโลโก้ทอง
   document.querySelectorAll('img[src*="ww-monogram"]').forEach(function (im) { im.src = LOGO; });
 
