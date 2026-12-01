@@ -239,3 +239,9 @@
 .hero.has-photo .hero-inner.v3-card { padding-bottom: 72px; }
 /* v3.16 การ์ดหน้าแรก: ดอกไม้มุมบนขนาดเท่ามุมล่าง */
 .hero-inner.v3-card .v3-peony { width: min(34vw, 200px); }
+/* v3.17 Gallery ชุดแดง (ล้านนา): กรอบโค้งแบบหน้าต่างวัด เล็กลง เรียงสลับขั้นบันได */
+.v2-ph.arch { padding: 5px; background: var(--v2-frame); border-radius: 999px 999px 8px 8px; box-shadow: 0 14px 24px -16px rgba(94,58,69,.6); }
+.v2-ph.arch img { border-radius: 999px 999px 5px 5px; border: 2px solid #fffaf6; box-sizing: border-box; }
+.v2-ph.c2 { grid-column: 2 / span 2; }
+.v2-ph.c4s { grid-column: 4 / span 2; }
+.v2-ph.drop { margin-top: 34px; }

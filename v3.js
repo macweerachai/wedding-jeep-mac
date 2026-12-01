@@ -72,8 +72,8 @@
     ['06', 'circle third', '50% 10%'], ['07', 'circle third', '55% 15%'], ['09', 'circle third', '50% 12%'],
     // ชุดแดง (ล้านนา)
     ['02', 'frame big', '50% 50%'],
-    ['01', 'rect half tilt-l', '40% 35%'], ['03', 'rect half tilt-r', '50% 60%'],
-    ['04', 'rect half tilt-l', '50% 50%'], ['05', 'rect half tilt-r', '60% 70%']
+    ['01', 'arch third c2', '40% 35%'], ['03', 'arch third c4s drop', '50% 60%'],
+    ['04', 'arch third c2', '50% 50%'], ['05', 'arch third c4s drop', '60% 70%']
   ];
   var col = document.querySelector('#v2-gallery .v2-collage');
   if (col) {
