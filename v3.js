@@ -15,9 +15,9 @@
   function peony(side) { var i = el('img', 'v3-peony ' + side); i.alt = ''; i.setAttribute('aria-hidden', 'true'); i.onerror = function () { i.remove(); }; i.src = PEONY; return i; }
 
   // รูปหน้าแรกใหม่ (ชุดเจ้าสาว + สูทน้ำตาล ริมหน้าต่าง)
-  var HERO_IMG = 'photos/image.jpg?v=2';
+  var HERO_IMG = 'photos/image.jpg?v=3';
   var hb = document.querySelector('.hero-bg img');
-  if (hb) { hb.src = HERO_IMG; hb.style.objectPosition = window.matchMedia('(max-width:899px)').matches ? '50% 22%' : '55% 16%'; }
+  if (hb) { hb.src = HERO_IMG; hb.style.objectPosition = window.matchMedia('(max-width:899px)').matches ? '58% 40%' : '58% 42%'; }
   document.querySelectorAll('.hero-bg source').forEach(function (s) { s.remove(); });
 
   // เปลี่ยนโลโก้ทุกจุดเป็นโลโก้ทอง
