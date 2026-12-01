@@ -254,3 +254,5 @@
 .v2-ph.arch.q { padding: 3px; }
 .v2-ph.arch.q img { border-width: 1.5px; }
 .v2-ph.q.drop { margin-top: 22px; }
+/* v3.19 Gallery: เอาข้อความ JIB & MAC · 2027 ใต้รูปออก */
+#v2-gallery .v2-tagline { display: none; }
