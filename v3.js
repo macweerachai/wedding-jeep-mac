@@ -55,7 +55,7 @@
   document.querySelectorAll('.p-photo img').forEach(function (im, i) {
     if (!FACES[i]) return;
     var f = el('span', 'v3-face'); f.setAttribute('role', 'img'); f.setAttribute('aria-label', i ? 'เจ้าบ่าว' : 'เจ้าสาว');
-    f.style.backgroundImage = 'url(' + FACES[i] + ')'; f.style.backgroundPosition = '50% 50%'; f.style.backgroundSize = 'cover';
+    f.style.backgroundImage = 'url(' + FACES[i] + ')'; f.style.backgroundPosition = '50% 58%'; f.style.backgroundSize = '155%';
     im.replaceWith(f);
   });
 
