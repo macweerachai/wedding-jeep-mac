@@ -1,0 +1,92 @@
+/* =========================================================
+   v3.css — ธีมให้ตรงกับการ์ด FINAL 5.4
+   พื้นชมพู #EFC6D0 · ตัวอักษรน้ำตาลแดง #7A4240 · ทอง · Cinzel / Corinthia
+   ========================================================= */
+:root {
+  --c-pink: #efc6d0;
+  --c-maroon: #7a4240;
+  --c-gold-1: #e8bf68;
+  --c-gold-2: #c08a35;
+  --c-gold-3: #8f5a1c;
+  --f-caps: 'Cinzel', 'Cormorant Garamond', serif;
+  --f-script: 'Corinthia', 'Great Vibes', cursive;
+}
+.v3-gold {
+  color: var(--c-gold-2);
+  background: linear-gradient(180deg, var(--c-gold-1) 0%, var(--c-gold-2) 55%, var(--c-gold-3) 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+
+/* ---------- หน้าเปิดซอง ---------- */
+.cover { background: var(--c-pink) !important; }
+.cover .cv-top, .cover .cv-date { font-family: var(--f-caps); color: var(--c-maroon); letter-spacing: .3em; }
+.cover .cv-names { font-family: var(--f-caps); font-weight: 600; color: var(--c-maroon); letter-spacing: .12em; font-size: clamp(30px, 9vw, 46px); }
+.cover .cv-names .v3-amp { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 1.5em; line-height: .6; margin: 0 .12em; }
+.cover .cv-seal { background: #fffaf3; }
+.cover .cv-seal img { object-fit: contain; padding: 14%; }
+.cover .cv-tag b { font-family: var(--f-script); font-weight: 700; font-size: 26px; }
+.v3-peony { position: absolute; top: 0; width: min(46vw, 300px); height: auto; pointer-events: none; z-index: 0; }
+.v3-peony.l { left: 0; }
+.v3-peony.r { right: 0; transform: scaleX(-1); }
+
+/* ---------- Hero แบบการ์ด ---------- */
+.hero-inner.v3-card {
+  position: relative; isolation: isolate;
+  background: var(--c-pink);
+  padding: 46px 18px 36px;
+  margin-inline: calc(50% - 50vw);
+  width: 100vw; max-width: none;
+  padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px));
+}
+.hero-inner.v3-card > *:not(.v3-peony) { position: relative; z-index: 1; }
+.hero-inner.v3-card .v3-peony { width: min(40vw, 230px); }
+.hero-inner.v3-card .kicker-en {
+  font-family: var(--f-caps); font-weight: 600; font-size: 13px; letter-spacing: .3em; color: var(--c-maroon);
+  display: flex; align-items: center; justify-content: center; gap: 14px; text-transform: uppercase;
+}
+.hero-inner.v3-card .kicker-en::before, .hero-inner.v3-card .kicker-en::after { content: ""; width: 34px; height: 1.2px; }
+.hero-inner.v3-card .kicker-en::before { background: linear-gradient(to right, rgba(122,66,64,0), var(--c-maroon)); }
+.hero-inner.v3-card .kicker-en::after { background: linear-gradient(to left, rgba(122,66,64,0), var(--c-maroon)); }
+.v3-logo { display: block; width: min(56vw, 230px); height: auto; margin: 14px auto 6px; }
+.hero-inner.v3-card .hero-names {
+  display: flex; align-items: center; justify-content: center; flex-wrap: nowrap; gap: 4px;
+  margin: 10px 0 2px; font-family: var(--f-caps); font-weight: 600; letter-spacing: .14em;
+  font-size: clamp(17px, 5.2vw, 26px); line-height: 1; color: var(--c-maroon);
+}
+.hero-inner.v3-card .hero-names span { display: inline-block; }
+.hero-inner.v3-card .hero-names .amp {
+  font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 2em;
+  letter-spacing: 0; margin: 0 .12em 0 0; line-height: .8; position: relative; top: .05em;
+}
+.hero-inner.v3-card .hero-th { font-family: 'Noto Serif Thai', var(--serif-th); color: var(--c-maroon); opacity: .85; margin-top: 8px; }
+.v3-orn { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 18px auto 4px; color: var(--c-maroon); opacity: .75; }
+.v3-orn::before, .v3-orn::after { content: ""; width: 70px; height: 1px; background: currentColor; }
+.v3-orn i { font-style: normal; font-size: 11px; }
+.v3-std { font-family: var(--f-script); font-weight: 700; font-size: clamp(44px, 13vw, 60px); line-height: 1.05; padding: 0 8px 4px; display: inline-block; }
+.v3-date { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; max-width: 360px; margin: 4px auto 0; color: var(--c-maroon); }
+.v3-date span { font-family: var(--f-caps); font-weight: 600; font-size: 12px; letter-spacing: .24em; padding: 5px 0 5px .24em; border-top: 1px solid var(--c-maroon); border-bottom: 1px solid var(--c-maroon); }
+.v3-date b { font-family: var(--f-caps); font-weight: 600; font-size: 44px; line-height: 1; }
+.hero-inner.v3-card .hero-date { border: 0; margin: 12px auto 0; padding: 0; color: var(--c-maroon); gap: 8px; }
+.hero-inner.v3-card .hero-date b { display: none; }
+.hero-inner.v3-card .hero-date span + span::before { content: "·"; margin-right: 8px; }
+.hero-inner.v3-card .hero-venue { color: var(--c-maroon); }
+.hero-inner.v3-card .countdown b { font-family: var(--f-caps); color: var(--c-maroon); }
+.hero-inner.v3-card .countdown div { border-color: rgba(122,66,64,.25); background: rgba(255,255,255,.55); }
+/* โลโก้เล็กมุมซ้ายบนของ hero ไม่ต้องแล้ว เพราะมีโลโก้ใหญ่ในการ์ด */
+.hero.has-photo .hero-mono { display: none !important; }
+
+/* ---------- หัวข้อสคริปต์ทั่วทั้งหน้า ให้เป็นทอง Corinthia ---------- */
+.v2-script { font-family: var(--f-script); font-weight: 700; padding: 0 8px 4px;
+  color: var(--c-gold-2); background: linear-gradient(180deg, var(--c-gold-1), var(--c-gold-2) 55%, var(--c-gold-3));
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.v2-band.blush { background: var(--c-pink); }
+.thanks-logo { width: 120px !important; height: auto !important; object-fit: contain; }
+
+@media (min-width: 900px) {
+  .hero-inner.v3-card { width: min(100%, 760px); margin-inline: auto; border-radius: 6px; box-shadow: 0 30px 60px -40px rgba(122,66,64,.5); }
+}
+/* มือถือ: ให้รูปคู่ด้านบนโชว์ก่อน แล้วการ์ดชมพูต่อด้านล่าง */
+@media (max-width: 899px) {
+  .hero.has-photo.hero-m { align-items: start; padding-top: 48svh; min-height: auto; }
+  .hero-inner.v3-card { border-radius: 4px; }
+}
