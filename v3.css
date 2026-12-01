@@ -245,3 +245,12 @@
 .v2-ph.c2 { grid-column: 2 / span 2; }
 .v2-ph.c4s { grid-column: 4 / span 2; }
 .v2-ph.drop { margin-top: 34px; }
+/* v3.18 Gallery: กริด 12 ช่อง (เดิม 6) เพื่อให้ชุดแดง 4 รูปอยู่แถวเดียวได้ */
+.v2-collage { grid-template-columns: repeat(12, 1fr); gap: 12px 8px; }
+.v2-ph.half { grid-column: span 6; }
+.v2-ph.third { grid-column: span 4; }
+.v2-ph.c4 { grid-column: 3 / span 8; }
+.v2-ph.q { grid-column: span 3; aspect-ratio: 3 / 4.6; }
+.v2-ph.arch.q { padding: 3px; }
+.v2-ph.arch.q img { border-width: 1.5px; }
+.v2-ph.q.drop { margin-top: 22px; }
