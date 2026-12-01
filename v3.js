@@ -65,9 +65,8 @@
   var GAL = [
     // ชุดสูทน้ำตาล
     ['14', 'frame c4', '50% 35%'],
-    ['10', 'rect half tilt-l', '45% 30%'], ['11', 'rect half tilt-r', '55% 40%'],
-    ['15', 'rect half tilt-l', '45% 45%'], ['16', 'rect half tilt-r', '58% 40%'],
-    ['12', 'rect half tilt-l', '45% 50%'], ['13', 'rect half tilt-r', '60% 40%'],
+    ['10', 'rect third tilt-l', '45% 30%'], ['11', 'rect third', '55% 40%'], ['15', 'rect third tilt-r', '45% 45%'],
+    ['16', 'rect third tilt-l', '58% 40%'], ['12', 'rect third', '45% 50%'], ['13', 'rect third tilt-r', '60% 40%'],
     // ชุดสูทดำ
     ['06', 'circle third', '50% 10%'], ['07', 'circle third', '55% 15%'], ['09', 'circle third', '50% 12%'],
     ['08', 'frame c4', '50% 50%'],
