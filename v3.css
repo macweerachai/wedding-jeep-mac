@@ -267,3 +267,13 @@
 }
 /* v3.21 รูปแหวน: ให้จางหมดก่อนถึงขอบล่างของส่วน ไม่มีเส้นตัด */
 .couple::before { inset: -40px -6% -6px; -webkit-mask-image: radial-gradient(ellipse 50% 46% at 50% 46%, #000 30%, transparent 100%); mask-image: radial-gradient(ellipse 50% 46% at 50% 46%, #000 30%, transparent 100%); }
+/* v3.22 ส่วนขอบคุณท้ายเว็บ: รูปถือร่มจางๆ เป็นพื้นหลัง (บ่าวสาวอยู่ใต้ข้อความ) */
+.thanks-block { position: relative; isolation: isolate; padding-top: 60px; padding-bottom: clamp(230px, 34vw, 360px); }
+.thanks-block::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: url(photos/umbrella.jpg?v=1) 54% 86% / cover no-repeat;
+  opacity: .38; filter: saturate(.85);
+  -webkit-mask-image: radial-gradient(ellipse 55% 55% at 50% 60%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 55% 55% at 50% 60%, #000 35%, transparent 100%);
+}
+.thanks-block .footer-th, .thanks-block .kicker-en { text-shadow: 0 0 12px #fffaf6, 0 0 4px #fffaf6; }
