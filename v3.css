@@ -321,3 +321,11 @@
 .v3-gal-nav.prev { left: -6px; }
 .v3-gal-nav.next { right: -6px; }
 .v3-gal-nav:hover { background: #fff; }
+/* v3.26 Gallery แยก 3 ชุด แต่ละชุดเลื่อนซ้าย-ขวา */
+.v3-gal-set { margin-top: 30px; }
+.v3-gal-set + .v3-gal-set { margin-top: 38px; }
+.v3-gal-set .v3-gal-wrap { margin-top: 6px; }
+.v3-gal-label { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 0; color: var(--c-maroon); }
+.v3-gal-label span { display: flex; align-items: center; gap: 12px; font-family: var(--f-caps); font-weight: 600; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; }
+.v3-gal-label span::before, .v3-gal-label span::after { content: ""; width: 30px; height: 1px; background: var(--c-gold-2); opacity: .7; }
+.v3-gal-label small { font-family: 'Sarabun', sans-serif; font-size: 13px; opacity: .75; }

@@ -75,20 +75,29 @@
     ['01', 'arch q', '40% 40%'], ['03', 'arch q drop', '62% 75%'],
     ['04', 'arch q', '45% 60%'], ['05', 'arch q drop', '68% 80%']
   ];
+  // แยก 3 ชุด (สูทน้ำตาล / สูทดำ / ชุดแดง) แต่ละชุดเป็นแถวเดียว เลื่อนซ้าย-ขวาได้
+  var SETS = [['Classic Brown', 'ชุดสูทน้ำตาล', 0, 7], ['Black & White', 'ชุดสูทดำ', 7, 11], ['Lanna Red', 'ชุดล้านนา', 11, 16]];
   var col = document.querySelector('#v2-gallery .v2-collage');
   if (col) {
-    col.innerHTML = GAL.map(function (g, i) {
-      var src = 'photos/gal-' + g[0] + '.jpg?v=1';
-      return '<button type="button" class="v2-ph v2-pop in ' + g[1] + '" style="--d:' + ((i % 3) * .12) + 's" data-src="' + src + '" aria-label="ดูรูป">' +
-        '<img src="' + src + '" alt="" loading="lazy" style="object-position:' + g[2] + '"></button>';
-    }).join('');
-    // แถวเดียว เลื่อนซ้าย-ขวา + ปุ่มลูกศร
-    var wrap = el('div', 'v3-gal-wrap'); col.parentNode.insertBefore(wrap, col); wrap.appendChild(col);
-    ['prev', 'next'].forEach(function (d) {
-      var b = el('button', 'v3-gal-nav ' + d, d === 'prev' ? '&#8249;' : '&#8250;');
-      b.type = 'button'; b.setAttribute('aria-label', d === 'prev' ? 'รูปก่อนหน้า' : 'รูปถัดไป');
-      b.addEventListener('click', function (e) { e.stopPropagation(); col.scrollBy({ left: (d === 'prev' ? -1 : 1) * col.clientWidth * 0.8, behavior: 'smooth' }); });
-      wrap.appendChild(b);
+    var host = col.parentNode, after = col.nextSibling;
+    SETS.forEach(function (st, si) {
+      var sec = el('div', 'v3-gal-set');
+      sec.appendChild(el('p', 'v3-gal-label', '<span>' + st[0] + '</span><small>' + st[1] + '</small>'));
+      var c = si === 0 ? col : el('div', 'v2-collage');
+      c.innerHTML = GAL.slice(st[2], st[3]).map(function (g, i) {
+        var src = 'photos/gal-' + g[0] + '.jpg?v=1';
+        return '<button type="button" class="v2-ph v2-pop in ' + g[1] + '" style="--d:' + ((i % 3) * .12) + 's" data-src="' + src + '" aria-label="ดูรูป">' +
+          '<img src="' + src + '" alt="" loading="' + (i < 3 ? 'eager' : 'lazy') + '" style="object-position:' + g[2] + '"></button>';
+      }).join('');
+      var wrap = el('div', 'v3-gal-wrap'); wrap.appendChild(c);
+      ['prev', 'next'].forEach(function (d) {
+        var b = el('button', 'v3-gal-nav ' + d, d === 'prev' ? '&#8249;' : '&#8250;');
+        b.type = 'button'; b.setAttribute('aria-label', d === 'prev' ? 'รูปก่อนหน้า' : 'รูปถัดไป');
+        b.addEventListener('click', function (e) { e.stopPropagation(); c.scrollBy({ left: (d === 'prev' ? -1 : 1) * c.clientWidth * 0.8, behavior: 'smooth' }); });
+        wrap.appendChild(b);
+      });
+      sec.appendChild(wrap);
+      host.insertBefore(sec, after);
     });
   }
 
