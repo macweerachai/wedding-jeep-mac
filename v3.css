@@ -336,3 +336,10 @@
 #v2-gallery .v2-ph.arch.big img { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; }
 #v2-gallery .v2-ph.circle.hero8 img { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%); }
 #v2-gallery .v2-ph.circle.hero8 img { width: auto; max-width: none; display: block; margin: 4% auto 0; }
+/* v3.28 Gallery: ชี้เมาส์แล้วรูปดุ๊กดิ๊ก */
+@keyframes v3Wiggle { 0%,100% { transform: rotate(0) scale(1.04); } 20% { transform: rotate(-3deg) scale(1.04); } 40% { transform: rotate(3deg) scale(1.04); } 60% { transform: rotate(-2deg) scale(1.04); } 80% { transform: rotate(2deg) scale(1.04); } }
+@media (hover: hover) {
+  #v2-gallery .v2-ph:hover { animation: v3Wiggle .5s ease-in-out infinite; z-index: 2; }
+}
+#v2-gallery .v2-ph:active { animation: v3Wiggle .4s ease-in-out 1; }
+@media (prefers-reduced-motion: reduce) { #v2-gallery .v2-ph:hover, #v2-gallery .v2-ph:active { animation: none; } }
