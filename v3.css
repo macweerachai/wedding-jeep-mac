@@ -277,3 +277,5 @@
   mask-image: radial-gradient(ellipse 55% 55% at 50% 60%, #000 35%, transparent 100%);
 }
 .thanks-block .footer-th, .thanks-block .kicker-en { text-shadow: 0 0 12px #fffaf6, 0 0 4px #fffaf6; }
+/* v3.23 รูปถือร่ม: กว้างขึ้นบนคอม และจางหมดทุกขอบ ไม่มีเส้นตัด */
+.thanks-block::before { inset: 0 -22%; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 52%, #000 38%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 52%, #000 38%, transparent 100%); }
