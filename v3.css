@@ -265,3 +265,5 @@
   -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 35%, transparent 100%);
   mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 35%, transparent 100%);
 }
+/* v3.21 รูปแหวน: ให้จางหมดก่อนถึงขอบล่างของส่วน ไม่มีเส้นตัด */
+.couple::before { inset: -40px -6% -6px; -webkit-mask-image: radial-gradient(ellipse 50% 46% at 50% 46%, #000 30%, transparent 100%); mask-image: radial-gradient(ellipse 50% 46% at 50% 46%, #000 30%, transparent 100%); }
