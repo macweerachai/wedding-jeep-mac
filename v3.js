@@ -83,7 +83,7 @@
   if (col) {
     var host = col.parentNode, after = col.nextSibling;
     SETS.forEach(function (st, si) {
-      var sec = el('div', 'v3-gal-set');
+      var sec = el('div', 'v3-gal-set s' + si);
       sec.appendChild(el('p', 'v3-gal-label', '<span>' + st[0] + '</span><small>' + st[1] + '</small>'));
       var c = si === 0 ? col : el('div', 'v2-collage');
       c.innerHTML = GAL.slice(st[2], st[3]).map(function (g, i) {
