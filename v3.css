@@ -366,3 +366,5 @@
 #v2-gallery .v3-gal-set.s2 .v2-ph.arch.q { aspect-ratio: 3 / 4.4; }
 #v2-gallery .v3-gal-set.s2 .v2-ph.arch.big { height: clamp(262px, 35vw, 350px); aspect-ratio: 4 / 3; }
 #v2-gallery .v3-gal-set.s2 .v2-ph.drop { margin-top: 0 !important; }
+/* v3.30 รูปแรกของทุกชุดขนาด/กรอบเท่ารูปอื่นในชุด */
+#v2-gallery .v3-gal-set.s0 .v2-ph:first-child { height: clamp(230px, 30vw, 300px); }
