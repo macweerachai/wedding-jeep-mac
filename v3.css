@@ -285,3 +285,39 @@
   inset: 30% -14% 0; background-image: url(photos/walk.jpg?v=1); background-size: cover; background-position: 60% 38%; opacity: .38;
   -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 45%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 45%, transparent 100%);
 }
+/* v3.25 ส่วนขอบคุณ: รูปจางสองข้าง ซ้าย = เดินจูงมือ, ขวา = ยืนจับมือในระเบียงวัด */
+.thanks-block { padding-top: 56px; padding-bottom: 70px; min-height: 300px; }
+.thanks-block::before, .thanks-block::after {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; width: 40%; pointer-events: none;
+  background-repeat: no-repeat; background-size: cover; opacity: .42; filter: saturate(.85);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 42%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 42%, transparent 100%);
+}
+.thanks-block::before { inset: 0 auto 0 -12%; width: 46%; background-image: url(photos/walk.jpg?v=1); background-position: 62% 40%; }
+.thanks-block::after { inset: 0 -10% 0 auto; width: 40%; background-image: url(photos/pillars.jpg?v=1); background-position: 50% 60%; }
+@media (max-width: 700px) {
+  .thanks-block { padding-top: 36px; padding-bottom: 250px; }
+  .thanks-block::before, .thanks-block::after { top: auto; bottom: 0; height: 250px; width: 54%; }
+  .thanks-block::before { left: -4%; right: auto; background-position: 64% 42%; }
+  .thanks-block::after { right: -4%; left: auto; background-position: 50% 62%; }
+}
+
+/* v3.25 Gallery: แถวเดียว เลื่อนซ้าย-ขวา */
+.v3-gal-wrap { position: relative; margin-top: 24px; }
+#v2-gallery .v2-collage {
+  display: flex; align-items: center; gap: 14px; margin: 0; padding: 16px 6px 20px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+#v2-gallery .v2-collage::-webkit-scrollbar { display: none; }
+#v2-gallery .v2-ph { flex: 0 0 auto; grid-column: auto !important; margin-top: 0 !important; height: clamp(230px, 32vw, 320px); width: auto; aspect-ratio: 3 / 4; scroll-snap-align: center; }
+#v2-gallery .v2-ph.big { aspect-ratio: 4 / 3; }
+#v2-gallery .v2-ph.circle { aspect-ratio: 1; height: clamp(170px, 22vw, 230px); }
+#v2-gallery .v2-ph.q { aspect-ratio: 3 / 4.4; }
+.v3-gal-nav {
+  position: absolute; top: 50%; z-index: 2; width: 42px; height: 42px; margin-top: -21px; padding: 0; border: 0; border-radius: 50%;
+  background: rgba(255,250,246,.92); color: var(--c-maroon); font-size: 28px; line-height: 40px; cursor: pointer;
+  box-shadow: 0 6px 16px -6px rgba(94,58,69,.45);
+}
+.v3-gal-nav.prev { left: -6px; }
+.v3-gal-nav.next { right: -6px; }
+.v3-gal-nav:hover { background: #fff; }

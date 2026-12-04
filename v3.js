@@ -82,6 +82,14 @@
       return '<button type="button" class="v2-ph v2-pop in ' + g[1] + '" style="--d:' + ((i % 3) * .12) + 's" data-src="' + src + '" aria-label="ดูรูป">' +
         '<img src="' + src + '" alt="" loading="lazy" style="object-position:' + g[2] + '"></button>';
     }).join('');
+    // แถวเดียว เลื่อนซ้าย-ขวา + ปุ่มลูกศร
+    var wrap = el('div', 'v3-gal-wrap'); col.parentNode.insertBefore(wrap, col); wrap.appendChild(col);
+    ['prev', 'next'].forEach(function (d) {
+      var b = el('button', 'v3-gal-nav ' + d, d === 'prev' ? '&#8249;' : '&#8250;');
+      b.type = 'button'; b.setAttribute('aria-label', d === 'prev' ? 'รูปก่อนหน้า' : 'รูปถัดไป');
+      b.addEventListener('click', function (e) { e.stopPropagation(); col.scrollBy({ left: (d === 'prev' ? -1 : 1) * col.clientWidth * 0.8, behavior: 'smooth' }); });
+      wrap.appendChild(b);
+    });
   }
 
   // ---------- รูป "วันที่ฉันตอบตกลง": ซูมเข้าหาบ่าวสาว ----------
