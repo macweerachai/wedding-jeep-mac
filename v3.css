@@ -329,3 +329,10 @@
 .v3-gal-label span { display: flex; align-items: center; gap: 12px; font-family: var(--f-caps); font-weight: 600; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; }
 .v3-gal-label span::before, .v3-gal-label span::after { content: ""; width: 30px; height: 1px; background: var(--c-gold-2); opacity: .7; }
 .v3-gal-label small { font-family: 'Sarabun', sans-serif; font-size: 13px; opacity: .75; }
+/* v3.27 สูทดำรูปแรก: วงกลมใหญ่ เห็นเต็มตัวถึงรองเท้า / ล้านนารูปแรก: หัวโค้ง */
+#v2-gallery .v2-ph.circle.hero8 { height: clamp(280px, 40vw, 380px); background: linear-gradient(180deg, #5c6467, #879396 60%, #93a0a3); }
+#v2-gallery .v2-ph.circle.hero8 img { object-fit: contain; object-position: 50% 50%; height: 92%; margin-top: 4%; border-radius: 0; }
+#v2-gallery .v2-ph.arch.big { border-radius: 50% 50% 8px 8px / 42% 42% 8px 8px; }
+#v2-gallery .v2-ph.arch.big img { border-radius: 50% 50% 5px 5px / 42% 42% 5px 5px; }
+#v2-gallery .v2-ph.circle.hero8 img { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 78%, transparent 100%); }
+#v2-gallery .v2-ph.circle.hero8 img { width: auto; max-width: none; display: block; margin: 4% auto 0; }
